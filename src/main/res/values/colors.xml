@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget colours before Android 12: fixed dark. values-v31 and values-night-v31 follow the wallpaper. -->
+<resources>
+    <color name="widget_bg">#F21F2024</color>
+    <color name="widget_button">#33FFFFFF</color>
+    <color name="widget_primary">#FFA8C7FA</color>
+    <color name="widget_on_primary">#FF062E6F</color>
+    <color name="widget_text">#FFFFFFFF</color>
+    <color name="widget_text_dim">#B3FFFFFF</color>
+</resources>

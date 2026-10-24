@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background>
+        <color android:color="#FF1E2A4A" />
+    </background>
+    <foreground>
+        <inset android:drawable="@drawable/ic_moon" android:inset="30%" />
+    </foreground>
+    <monochrome>
+        <inset android:drawable="@drawable/ic_moon" android:inset="30%" />
+    </monochrome>
+</adaptive-icon>

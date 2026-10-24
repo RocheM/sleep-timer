@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translucent grey reads on light and dark; a selected chip (the time on screen) takes the accent. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:alpha="0.4" android:color="?android:attr/colorAccent" android:state_selected="true" />
+    <item android:color="#4D808080" />
+</selector>

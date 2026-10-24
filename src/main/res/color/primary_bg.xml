@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main action pill: accent when it can be pressed, grey like the Pixel clock's Start when it can't. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#4D808080" android:state_enabled="false" />
+    <item android:color="?android:attr/colorAccent" />
+</selector>

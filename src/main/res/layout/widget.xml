@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home-screen widget (RemoteViews): SleepWidget toggles idle/active. Tapping outside the buttons opens the app. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/idle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="google-sans"
+            android:text="Sleep timer"
+            android:textColor="@color/widget_text_dim"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/duration"
+            android:text="30:00"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="google-sans"
+            android:textColor="@color/widget_text"
+            android:textSize="40sp" />
+
+        <Button
+            android:id="@+id/start"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/widget_pill_primary"
+            android:fontFamily="google-sans"
+            android:stateListAnimator="@null"
+            android:text="Start"
+            android:textAllCaps="false"
+            android:textColor="@color/widget_on_primary"
+            android:textSize="16sp" />
+
+        <!-- Presets: SleepWidget sets the labels from MainActivity.CHIP_MINUTES; these texts only show in the widget picker preview. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/chip0"
+                android:text="15m"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="3dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill"
+                android:fontFamily="google-sans"
+                android:stateListAnimator="@null"
+                android:textAllCaps="false"
+                android:textColor="@color/widget_text"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/chip1"
+                android:text="30m"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="3dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill"
+                android:fontFamily="google-sans"
+                android:stateListAnimator="@null"
+                android:textAllCaps="false"
+                android:textColor="@color/widget_text"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/chip2"
+                android:text="45m"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="3dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill"
+                android:fontFamily="google-sans"
+                android:stateListAnimator="@null"
+                android:textAllCaps="false"
+                android:textColor="@color/widget_text"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/chip3"
+                android:text="1h"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="3dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill"
+                android:fontFamily="google-sans"
+                android:stateListAnimator="@null"
+                android:textAllCaps="false"
+                android:textColor="@color/widget_text"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/active"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <Chronometer
+            android:id="@+id/countdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="google-sans"
+            android:textColor="@color/widget_text"
+            android:textSize="40sp" />
+
+        <TextView
+            android:id="@+id/ends_at"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="google-sans"
+            android:textColor="@color/widget_text_dim"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/stop"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill"
+                android:fontFamily="google-sans"
+                android:stateListAnimator="@null"
+                android:text="Stop"
+                android:textAllCaps="false"
+                android:textColor="@color/widget_text"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/restart"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/widget_pill_primary"
+                android:fontFamily="google-sans"
+                android:stateListAnimator="@null"
+                android:text="Restart"
+                android:textAllCaps="false"
+                android:textColor="@color/widget_on_primary"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
